@@ -1,0 +1,15 @@
+Package: gh-release
+Version: 1.0.0
+Architecture: all
+Maintainer: CrownX
+Depends: python, python-requests, python-rich, python-readchar
+Filename: pool/main/gh-release_1.0.0_all.deb
+Size: 3140
+MD5sum: bb1ffac2d5f5aee5fe21c3e2fe5b4df5
+SHA1: fef1b9fca06b83135db8e9f8ef542cb485bf4d08
+SHA256: e04509a385c638c4c33125f4649666adf294b6b5b48cf4117b7ae160352e3cd2
+Section: devel
+Priority: optional
+Description: Interactive GitHub Release Creator
+ Interactive terminal tool to create GitHub releases and upload assets.
+
